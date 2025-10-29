@@ -1,0 +1,46 @@
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\bin\Debug\Практика 4.exe.config
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\bin\Debug\Практика 4.exe
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\bin\Debug\Практика 4.pdb
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика 4.csproj.AssemblyReference.cache
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика_4.Form1.resources
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика_4.Properties.Resources.resources
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика_4.RegistrationForm.resources
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика 4.csproj.GenerateResource.cache
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика 4.csproj.CoreCompileInputs.cache
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика 4.exe
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика 4.pdb
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика_4.ResultForm.resources
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика_4.EditQuestionsForm.resources
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика_4.PasswordDialog.resources
+C:\Users\79126\Desktop\GAMES\C#\колледж\ПиТ ПМ - практика\Практика 4\obj\Debug\Практика_4.AddQuestionForm.resources
+C:\Users\79126\Desktop\Практика 4\bin\Debug\Практика 4.exe.config
+C:\Users\79126\Desktop\Практика 4\bin\Debug\Практика 4.exe
+C:\Users\79126\Desktop\Практика 4\bin\Debug\Практика 4.pdb
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика 4.csproj.AssemblyReference.cache
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика_4.AddQuestionForm.resources
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика_4.EditQuestionsForm.resources
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика_4.Form1.resources
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика_4.PasswordDialog.resources
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика_4.Properties.Resources.resources
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика_4.RegistrationForm.resources
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика_4.ResultForm.resources
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика 4.csproj.GenerateResource.cache
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика 4.csproj.CoreCompileInputs.cache
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика 4.exe
+C:\Users\79126\Desktop\Практика 4\obj\Debug\Практика 4.pdb
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\bin\Debug\Практика 4.exe.config
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\bin\Debug\Практика 4.exe
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\bin\Debug\Практика 4.pdb
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика 4.csproj.AssemblyReference.cache
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика 4.exe.config
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика_4.AddQuestionForm.resources
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика_4.EditQuestionsForm.resources
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика_4.Form1.resources
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика_4.PasswordDialog.resources
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика_4.Properties.Resources.resources
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика_4.RegistrationForm.resources
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика_4.ResultForm.resources
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика 4.csproj.GenerateResource.cache
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика 4.csproj.CoreCompileInputs.cache
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика 4.exe
+Z:\Учеба\ДРУГОЕ\ПРАКТИКА\Практика 4\obj\Debug\Практика 4.pdb
